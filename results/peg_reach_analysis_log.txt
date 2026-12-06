@@ -1,0 +1,120 @@
+Ad12 knob vs Ad5 knob: 89/181 identical (49%)
+Superposition: 143 core CA pairs, RMSD 0.98 A
+
+knob-CAR D1 contacts (<=5.5 A residue pairs) / clashes (<2 A) / closest approach (A)
+ chain A: core 60/0/2.2 | full extension 0/0/20.3 | residual GGGGS-PLG 0/0/20.3
+ chain B: core 0/0/23.8 | full extension 0/0/38.6 | residual GGGGS-PLG 0/0/38.6
+ chain C: core 6/1/1.7 | full extension 0/0/14.2 | residual GGGGS-PLG 0/0/14.2
+
+CAR footprint mapped to Ad5 numbering: [404, 406, 407, 408, 409, 416, 417, 418, 420, 441, 442, 446, 474, 477, 482, 484, 485, 486, 487, 488]
+Anchor (Cys SG) -> nearest CAR atom (A): {'A': 31.0, 'B': 60.9, 'C': 33.7}
+Anchor -> nearest footprint CA on any chain (A): {'A': 34.7, 'B': 33.5, 'C': 32.6}
+Anchor-anchor distances (A): {'AB': 58.4, 'AC': 61.3, 'BC': 58.1}
+
+PEG coil size (R_F = 0.35 nm * N^0.6):
+  2 kDa: N=45, R_F=3.5 nm
+  5 kDa: N=114, R_F=6.0 nm
+  20 kDa: N=454, R_F=13.8 nm
+  40 kDa: N=908, R_F=20.8 nm
+
+Wrote corrected models to ./structures/complexes/ (chains A,B,C = Ad5 knob monomers numbered 381-593; chain D = CAR D1)
+
+--- fraction of the 20 CAR-footprint residues (chain-A copy) within R_F of the Cys anchor ---
+2 kDa: R_F=3.5 nm | anchor on chain A: 0/20 = 0% | any of 3 anchors: 0/20 = 0%
+5 kDa: R_F=6.0 nm | anchor on chain A: 19/20 = 95% | any of 3 anchors: 19/20 = 95%
+20 kDa: R_F=13.8 nm | anchor on chain A: 20/20 = 100% | any of 3 anchors: 20/20 = 100%
+range of chain-A anchor -> footprint residue distances (nm): 3.5-6.1
+{
+"align": {
+"ident": 89,
+"n": 181,
+"pct": 49,
+"core_pairs": 143,
+"rmsd": 0.980001894023554
+},
+"contacts": {
+"A": {
+"core": 60,
+"core_clash": 0,
+"core_min": 2.1595509750193154,
+"ext": 0,
+"ext_clash": 0,
+"ext_min": 20.28887871728944,
+"scar": 0,
+"scar_min": 20.28887871728944
+},
+"B": {
+"core": 0,
+"core_clash": 0,
+"core_min": 23.822997281720887,
+"ext": 0,
+"ext_clash": 0,
+"ext_min": 38.559940117841464,
+"scar": 0,
+"scar_min": 38.559940117841464
+},
+"C": {
+"core": 6,
+"core_clash": 1,
+"core_min": 1.7203428468891926,
+"ext": 0,
+"ext_clash": 0,
+"ext_min": 14.162105864908112,
+"scar": 0,
+"scar_min": 14.162105864908112
+}
+},
+"sg_to_car_nm": {
+"A": 3.102040125047512,
+"B": 6.088740196624704,
+"C": 3.373388176801697
+},
+"sg_to_fp_nm": {
+"A": 3.468695171098202,
+"B": 3.3476745137483106,
+"C": 3.260698474253639
+},
+"sg_spacing_nm": [
+5.841494495418101,
+6.1256826378780005,
+5.813224375507966
+],
+"e581_to_car_nm": {
+"A": 2.6611776606279953,
+"B": 3.8377673476155265,
+"C": 1.219985377255132
+},
+"e581_spacing_nm": [
+2.741429271383814,
+2.745056580473341,
+2.7451600499788706
+],
+"within": {
+"2 kDa": {
+"A": 0,
+"anyc": 0
+},
+"5 kDa": {
+"A": 19,
+"anyc": 19
+},
+"20 kDa": {
+"A": 20,
+"anyc": 20
+}
+},
+"RF": {
+"2 kDa": 3.453969467026308,
+"5 kDa": 5.985252811211536,
+"20 kDa": 13.750500116960144
+},
+"dist_range_A_nm": [
+3.468695171098202,
+6.113585894546667
+],
+"sasa": {
+"P207_G209": 73.51090664172479,
+"L210_G212": 76.31240941268386,
+"tail_all": 71.77211648198573
+}
+}
