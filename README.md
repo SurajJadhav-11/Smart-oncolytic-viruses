@@ -1,7 +1,7 @@
 # Smart Oncolytic Viruses: a protease-cleavable PEG shield for oncolytic adenovirus 5 (Lock 1)
 
 **Status:** computational design and feasibility study. There is no experimental validation and nothing here has been peer reviewed.
-A non-peer-reviewed technical report is available on Zenodo: https://doi.org/10.5281/zenodo.24585259
+A non-peer-reviewed technical report is available on Zenodo:https://doi.org/10.5281/zenodo.24652591
 Locks 2 and 3 (below) are design concepts and have **not** been modelled.
 
 ## Idea
@@ -81,4 +81,4 @@ for the content.
 ## License and citation
 Code: MIT License (see `LICENSE`).
 
-Please cite the technical report (not peer reviewed): Jadhav SS. A Protease-Cleavable PEG Shield for Oncolytic Adenovirus 5 (Lock 1 of a Three-Lock Safety Concept): In Silico Design and Feasibility Analysis. Zenodo, 2026. https://doi.org/10.5281/zenodo.24585259
+Please cite the technical report (not peer reviewed): Jadhav SS. A Protease-Cleavable PEG Shield for Oncolytic Adenovirus 5 (Lock 1 of a Three-Lock Safety Concept): In Silico Design and Feasibility Analysis. Zenodo, 2026.https://doi.org/10.5281/zenodo.24652591
